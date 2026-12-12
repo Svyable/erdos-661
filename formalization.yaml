@@ -1,0 +1,57 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+# DRAFT — not submitted. Palomar submission is Sven's per-action decision.
+version: "v0.4"
+
+project:
+  name: "Erdős Problem 661, variant lenz: Lenz's two-circle configuration in R^4"
+  description: >-
+    Lean 4 formalization of Erdős Problem 661 variant
+    erdos_661.variants.lenz as stated in
+    google-deepmind/formal-conjectures
+    (FormalConjectures/ErdosProblems/661.lean, main
+    9c07ad104a66d835e6318480010d5c17f940adec, fetched live
+    2026-12-12): for every n there are two disjoint n-point sets
+    A, B in EuclideanSpace R (Fin 4) with every cross distance
+    dist x y = 1. Proof is Lenz's classical construction: n points
+    on the circle of radius 1/sqrt(2) in the first two coordinates
+    and n points on the circle of radius 1/sqrt(2) in the last two
+    coordinates, parametrized without trigonometry as
+    (a_k, sqrt(1/2 - a_k^2), 0, 0) and (0, 0, a_k, sqrt(1/2 - a_k^2))
+    with a_k = k/(2(n+1)) for k < n, so every cross distance squared
+    is 1/2 + 1/2 = 1. The theorem statement is copied verbatim from
+    formal-conjectures (Apache License 2.0); the variant needs no
+    custom definitions from that file (crossDistanceSet and
+    minimalCrossDistances are not used), so none are included and
+    comparator definition_names is empty. The proof is original to
+    this package — formal-conjectures states the variant as research
+    solved with a sorry and no formal_proof link, and a Palomar
+    registry scan on 2026-12-12 found no entry for erdos_661.
+    Classical formalization (Lenz's observation, via
+    erdosproblems.com/661) — not new mathematics, not a novel
+    resolution. The main Erdős 661 question (o(n/sqrt(log n)) in
+    R^2) is open and is not claimed; nor are the grid_upper_bound
+    or little_o_distinct_distances variants.
+  authors:
+    - "Sven Hardy Benson"
+  license: "Apache-2.0 (statement); proof original to this package"
+  responsible_maintainers:
+    - "Sven Hardy Benson"
+
+classification:
+  arxiv: ["math.MG"]
+  msc2020: ["52C10"]
+
+sources:
+  - title: "Erdős Problem 661 (Lenz observation in R^4)"
+    authors: ["Thomas Bloom (erdosproblems.com)"]
+    id: "erdosproblems-661"
+    type: "website"
+    location: "https://www.erdosproblems.com/661"
+    relationship: "formalizes"
+    note: "States Lenz's observation: 2n distinct points in R^4 split into two n-point sets with all cross distances 1, via two orthogonal circles of radius 1/sqrt(2)."
+    author_endorsement: "n/a"
+
+related_formalizations:
+  - id: "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/661.lean"
+    relationship: "adapts"
+    note: "Statement copied verbatim (Apache-2.0) at main 9c07ad104a66d835e6318480010d5c17f940adec; the variant is a sorry there with no formal_proof link (checked 2026-12-12)."
