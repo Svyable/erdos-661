@@ -33,7 +33,7 @@ project:
     or little_o_distinct_distances variants.
   authors:
     - "Sven Hardy Benson"
-  license: "Apache-2.0 (statement); proof original to this package"
+  license: "Apache-2.0"
   responsible_maintainers:
     - "Sven Hardy Benson"
 

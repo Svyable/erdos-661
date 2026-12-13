@@ -59,3 +59,8 @@ checks with falsifier controls (mutated `dist = 2`, mutated
 control of the construction for `n ∈ {0, 1, 2, 5, 50}`.
 `Challenge.lean` carries the comparator `sorry` by design; the
 solution path has none.
+
+## License
+
+Apache License 2.0 — see `LICENSE`. Attribution and license scope
+for copied/ported material: see `NOTICE.md`.
